@@ -1,0 +1,30 @@
+::: {.content-visible when-format="html"}
+
+<!-- No caption here. This include is wrapped in a Quarto figure div in
+     chapters/ch51-discovery-of-multiple-maps.qmd, which supplies the caption
+     and cross-reference label. -->
+
+```{=html}
+<div class="prf-explainer-embed" style="margin: 0.75rem 0 0.25rem;">
+  <div style="position: relative; width: 100%; aspect-ratio: 16 / 9; border: 1px solid #d0d7de; border-radius: 6px; overflow: hidden; background: #ffffff;">
+    <iframe
+      src="https://dlinhardt.github.io/prf-explainer/"
+      title="How the Brain Maps the Visual Field: Population receptive field (pRF) mapping, explained — David Linhardt"
+      style="width: 100%; height: 100%; border: 0;"
+      loading="lazy"
+      allowfullscreen>
+    </iframe>
+  </div>
+  <p style="font-size: 0.85em; color: #555; margin: 0.4rem 0 0;">
+    Click inside the slides and press <strong>&rarr;</strong> or <strong>Space</strong> to step through, <strong>F</strong> for full screen, and drag/scroll directly on the interactive pRF slides.
+    &middot; <a href="https://dlinhardt.github.io/prf-explainer/" target="_blank" rel="noopener noreferrer">Open in a new tab</a>
+    &middot; <a href="https://github.com/dlinhardt/prf-explainer" target="_blank" rel="noopener noreferrer">Source repository</a>
+  </p>
+</div>
+```
+
+:::
+
+::: {.content-visible when-format="pdf"}
+*Interactive slides — available in the HTML edition and online at <https://dlinhardt.github.io/prf-explainer/>.*
+:::

@@ -123,3 +123,15 @@ The two synthetic periventricular lesions in Figure 10.12 are not in the data.
 They are placed by `chapters/includes/fig-flair-protocol.qmd`, following the
 convention of the mOOC's T1 class application example: $T_1$ raised 10% and
 $T_2$ doubled over the white matter they replace.
+
+---
+
+## prf-explainer — "How the Brain Maps the Visual Field"
+
+- **Used in:** `chapters/ch51-discovery-of-multiple-maps.qmd` via `chapters/includes/fig-prf-explainer.qmd`
+- **Author:** David Linhardt, High Field MR Center, Medical University of Vienna
+- **Source:** <https://dlinhardt.github.io/prf-explainer/> · <https://github.com/dlinhardt/prf-explainer>
+- **Licences:** CC BY 4.0 (slides, text, figures, exported subject data); MIT (JavaScript and CSS code); Medical University of Vienna logos remain institutional trademarks.
+
+Embedded via iframe and linked directly to the author's canonical GitHub Pages
+site without modification.

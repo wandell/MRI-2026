@@ -80,6 +80,26 @@ Combining eccentricity and polar-angle maps delineates map boundaries directly: 
 
 Even within a single, well-defined map like V1, there is substantial individual variation: total V1 surface area varies roughly 2.5-fold across neurologically normal individuals, and this variation is coordinated with the size of the optic tract and LGN in the same individual — larger peripheral visual structures go with larger V1 [@andrews1997-correlatedsizevariations; @dougherty2003-v1v2v3representations].
 
+## Population receptive field (pRF) mapping
+
+Traveling-wave mapping estimates a single preferred visual-field location (eccentricity and polar angle) for each voxel from the phase of its response to periodic rings and wedges. A more general forward-modeling framework — **population receptive field (pRF) mapping** — models the aggregate visual-field sensitivity of the neuronal population inside each voxel directly [@dumoulinPopulationReceptiveField2008]. A voxel's pRF is not a single-neuron receptive field; rather, it is a model-derived summary of the combined receptive fields of the hundreds of thousands of neurons sampled by that voxel.
+
+In the standard isotropic Gaussian pRF model, each voxel's spatial sensitivity over visual-field coordinates $\mathbf{x} = (x, y)$ (in degrees of visual angle) is parameterized by a center $\boldsymbol{\mu} = (x_0, y_0)$ and a size $\sigma$:
+
+$$
+g(\mathbf{x}; \boldsymbol{\mu}, \sigma) = \exp\!\left(-\frac{\|\mathbf{x} - \boldsymbol{\mu}\|^2}{2\sigma^2}\right).
+$$ {#eq-ch51-prf-gaussian}
+
+Given a stimulus aperture sequence $s(\mathbf{x}, t)$ — commonly a high-contrast flickering checkerboard bar sweeping across the visual field in multiple directions, interleaved with blank periods — the predicted neural response $\hat{r}(t)$ is the spatial overlap of the stimulus with the pRF, which is then convolved with a hemodynamic response function (HRF) $h(t)$ to predict the measured BOLD time course $\hat{y}(t)$. Fitting $(x_0, y_0, \sigma)$ to maximize the variance explained ($R^2$) of each voxel's measured fMRI signal yields cortical maps of eccentricity, polar angle, and pRF size, though all parameter estimates depend on the stimulus design, HRF assumptions, preprocessing, and fit quality.
+
+The interactive explainer by @linhardt2026-prfexplainer, embedded in @fig-ch51-prf-explainer, walks through every step of a pRF measurement — from visual-field organization and cortical inflation to stimulus overlap, HRF convolution, model fitting, and the resulting cortical activation wave — computed live in the browser from a real 3 T fMRI session.
+
+:::: {#fig-ch51-prf-explainer}
+{{< include "includes/fig-prf-explainer.qmd" >}}
+
+Interactive step-by-step explainer of population receptive field (pRF) mapping by David Linhardt [@linhardt2026-prfexplainer], based on the pRF modeling framework of @dumoulinPopulationReceptiveField2008. Readers can step through the slides and directly drag the pRF center, scroll to adjust pRF size $\sigma$, or click the visual field to test candidate fits against a real 3 T V1 time course.
+::::
+
 ## From single maps to a catalog
 
 By the 2000s, phase-encoded fMRI mapping of the kind illustrated above had been applied broadly enough to produce something like a catalog of human visual field maps: not just V1, V2, and V3, but numerous additional maps in lateral, ventral, and dorsal occipital cortex, and further maps extending into posterior parietal cortex.
