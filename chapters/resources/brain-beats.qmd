@@ -86,7 +86,7 @@ anterior, middle, and posterior cerebral arteries; venous blood drains through
 the superior sagittal and transverse sinuses (@fig-brainbeats-blood-flow).
 Directly imaging the vascular pulsation over a single heartbeat shows the
 negative MR signal changes propagating through the vasculature
-(@vid-brainbeats-vasculature).
+(@fig-brainbeats-vasculature).
 
 ![Blood flow schematic: arterial supply (carotid/basilar, anterior/middle/
 posterior cerebral arteries) and venous drainage (superior sagittal, transverse
@@ -94,13 +94,13 @@ sinuses).](images/brain-beats/blood-flow-schematic.png){#fig-brainbeats-blood-fl
 
 ::: {.content-visible when-format="html"}
 ![Vasculature: negative MR pulsations over a single
-heartbeat.](images/brain-beats/vasculature-pulsation.mp4){#vid-brainbeats-vasculature width="80%" loop="true" autoplay="true" muted="true"}
+heartbeat.](images/brain-beats/vasculature-pulsation.mp4){#fig-brainbeats-vasculature width="80%" loop="true" autoplay="true" muted="true"}
 :::
 
 ::: {.content-visible when-format="pdf"}
 ![Vasculature: negative MR pulsations over a single heartbeat (video; see the
 HTML version for the
-animation).](images/brain-beats/vasculature-pulsation.png){#vid-brainbeats-vasculature width="80%"}
+animation).](images/brain-beats/vasculature-pulsation.png){#fig-brainbeats-vasculature width="80%"}
 :::
 
 The same cardiac cycle drives CSF motion. CSF flows from the lateral ventricles

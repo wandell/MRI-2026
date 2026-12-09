@@ -42,8 +42,22 @@ This repository is a Quarto book project for *Human Neuroimaging with MRI: A Pri
 Use the task-specific skills in `.github/skills/` when the request matches one of these workflows:
 
 - Quarto authoring and chapter formatting
+- Interactive figures, WebAssembly (`qMRust`) simulations, Canvas/WebGL explainers (`prf-explainer`), and Manim animations (`interactive-figures`)
 - PPTX slide extraction and conversion into Quarto content
 - Standalone HTML publishing and upload
 - MATLAB tutorial evaluation and publishing (`code/`, `teachmri` repo)
 - Bibliography file coordination — adding sources, syncing `paperpile.bib` from the shared master, or diagnosing a broken citation (`bib-crossref-indexing`)
 - Backward-pointing chapter cross-references for a review/recap chapter (`crossref-indexing`)
+- Git branches, commits, pushing, and pull requests (`git-workflow`)
+
+## Git workflow
+
+**Never push directly to `main`.** All work must be conducted on a feature branch and merged exclusively via a pull request (PR) on GitHub (<https://github.com/wandell/MRI-2026>).
+
+1. **Branch:** Always branch from an up-to-date `main`: `git checkout main && git pull origin main`, then `git checkout -b <branch-name>`.
+2. **Commit:** Keep commits localized and descriptive. Do not commit build artifacts (`_book/`, `.quarto/`).
+3. **Push:** Push the feature branch to origin: `git push -u origin <branch-name>`.
+4. **Open PR:** Create a pull request for review on GitHub using `gh pr create --web` (or `gh pr create --fill` and share the PR URL).
+5. **Review & CI:** Allow GitHub Actions (`ci.yml`) to render the book and verify internal links on the PR.
+6. **Merge:** Complete the merge on GitHub. Once merged, sync local `main`: `git checkout main && git pull origin main`.
+See `.github/skills/git-workflow/SKILL.md` for complete operating procedures.

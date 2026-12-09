@@ -1,0 +1,80 @@
+---
+name: git-workflow
+description: Manage git branches, commits, pushing, and pull requests for MRI-2026. Use whenever preparing, committing, or pushing changes, creating branches, or opening pull requests on GitHub.
+---
+
+# MRI-2026 Git and Pull Request Workflow
+
+## Core Principle: Never Push Directly to `main`
+
+All commits to the codebase must enter `main` via a **pull request (PR)** on GitHub (<https://github.com/wandell/MRI-2026>), never via a direct `git push origin main`. This guarantees:
+- Every change is reviewed on GitHub before landing.
+- Automated CI (`.github/workflows/ci.yml`) validates Quarto rendering and internal link integrity before merging.
+- Git history remains clean, traceable, and revertible.
+
+## Step-by-Step Workflow
+
+### 1. Start from an Up-to-Date `main`
+Always ensure your local `main` is fresh before branching:
+```bash
+git checkout main
+git pull origin main
+```
+
+### 2. Create a Feature Branch
+Create a descriptive branch for the task:
+```bash
+git checkout -b <branch-name>
+```
+Naming conventions:
+- `dev-<topic>` or `feat-<topic>` for content, chapters, figures, or interactive explainers (e.g., `feat-prf-explainer`, `dev-signals`)
+- `fix-<topic>` for corrections, broken links, errata, or formatting fixes (e.g., `fix-bib-links`, `fix-callout-syntax`)
+- `refactor-<topic>` for prose revisions, chapter re-organization, or asset restructuring
+
+### 3. Stage and Commit Changes
+Keep commits focused and coherent. Inspect changes before staging:
+```bash
+git status
+git diff
+git add <target-files>
+git commit -m "type(scope): concise description"
+```
+Rules for commits:
+- Do not commit generated build outputs (`_book/`, `.quarto/`, `.html.md` debug files) or OS cruft (`.DS_Store`).
+- Verify with `git status` that only intended files are staged.
+
+### 4. Push Feature Branch to GitHub
+Push the branch and set upstream:
+```bash
+git push -u origin <branch-name>
+```
+
+### 5. Open a Pull Request on GitHub
+Open the PR in the browser using the GitHub CLI:
+```bash
+gh pr create --web
+```
+If running non-interactively or web opening is unavailable:
+```bash
+gh pr create --title "Short PR Title" --body "Summary of changes" --base main
+```
+Always provide the contributor/user with the direct URL to the PR on GitHub (`https://github.com/wandell/MRI-2026/pull/...`) so it can be reviewed on the main site.
+
+### 6. Review and CI Verification
+- The GitHub Actions `CI` workflow (`.github/workflows/ci.yml`) automatically triggers on the PR:
+  - Renders the full Quarto book (`quarto render`).
+  - Runs `python3 utility/check_internal_links.py`.
+- Review the PR diff and CI check results on GitHub before merging.
+
+### 7. Merge on GitHub and Sync Locally
+- Complete the merge on GitHub ("the main site"). The CI workflow automatically deletes the merged head branch on GitHub.
+- Once merged, update the local repository:
+```bash
+git checkout main
+git pull origin main
+git branch -d <branch-name>       # delete local feature branch
+git fetch --prune origin          # clean up remote tracking refs
+```
+
+## Prohibited Actions
+Never push to `main` (including a bare `git push` while on `main`), commit directly to `main`, force-push `main`, or land book, chapter, or configuration changes without a PR. Each one bypasses the review and CI described above.
