@@ -4,6 +4,7 @@
      chapters/ch51-discovery-of-multiple-maps.qmd, which supplies the caption
      and cross-reference label. -->
 
+```{=html}
 <div class="prf-explainer-embed" style="margin: 0.75rem 0 0.25rem;">
   <div style="position: relative; width: 100%; aspect-ratio: 16 / 9; border: 1px solid #d0d7de; border-radius: 6px; overflow: hidden; background: #ffffff;">
     <iframe
@@ -20,6 +21,7 @@
     &middot; <a href="https://github.com/dlinhardt/prf-explainer" target="_blank" rel="noopener noreferrer">Source repository</a>
   </p>
 </div>
+```
 
 :::
 
