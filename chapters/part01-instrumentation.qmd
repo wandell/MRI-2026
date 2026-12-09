@@ -12,7 +12,7 @@ We begin with an overview of the MRI instrumentation. An MRI system is organized
 
 Next, we introduce the two main types of electromagnetic coils:
 
-- **Radiofrequency (RF) coils**, which excite nuclear spins and record the resulting signals. We explore this process at the beginning of the next part, starting with the free induction decay experiment in [Introduction to MR signals](part2-signals.qmd).
+- **Radiofrequency (RF) coils**, which excite nuclear spins and record the resulting signals. We explore this process at the beginning of the next part, starting with the free induction decay experiment in [Introduction to MR signals](part02-signals.qmd).
 - **Gradient coils**, which vary the magnetic field spatially to enable image formation.
 
 Finally, we discuss **MRI safety**, outlining the physical hazards of working around a high-field magnet and the essential safety practices required for all operators and subjects.

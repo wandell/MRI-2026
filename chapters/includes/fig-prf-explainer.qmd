@@ -1,7 +1,7 @@
 ::: {.content-visible when-format="html"}
 
 <!-- No caption here. This include is wrapped in a Quarto figure div in
-     chapters/ch51-discovery-of-multiple-maps.qmd, which supplies the caption
+     chapters/vis-03-discovery-of-multiple-maps.qmd, which supplies the caption
      and cross-reference label. -->
 
 ```{=html}
