@@ -1,4 +1,10 @@
-![](chapters/images/front-mri-2026.png){fig-align="center" width="80%"}
+---
+published-title: "First drafted"
+date-modified: today
+modified-title: "Last updated"
+---
+
+![](chapters/images/front-mri-primer.png){fig-align="center" width="80%"}
 
 # Course Overview {.unnumbered}
 Magnetic resonance imaging (MRI) is a primary scientific tool for measuring living human brain structure and function. This course bridges the gap between physics and application, teaching students how to generate anatomical images (sMRI and dMRI), measure quantitative tissue properties (qMRI), and assess brain activity (fMRI).
@@ -11,6 +17,13 @@ This course is designed around active, live interaction. While we provide Panopt
 
 ## Course topics
 Review the menu at the left for an overview of the topics covered in the course.  The different parts are collapsible, so you should be able to leaf through the coverage.
+
+## Contributors
+
+- Brian Wandell
+- Jon Winawer
+- Nikola Stikov
+- Mathieu Boudreau
 
 
 
