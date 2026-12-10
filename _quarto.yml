@@ -14,84 +14,84 @@ book:
   date: "06/01/2026"
   chapters:
     - index.qmd
-    - part: chapters/part1-instrumentation.qmd
+    - part: chapters/part01-instrumentation.qmd
       chapters:
-       - chapters/ch01-big-iron.qmd
-       - chapters/ch02-gradient-coils.qmd
-       - chapters/ch03-rf-coils.qmd
-       - chapters/ch04-safety.qmd
-    - part: chapters/part2-signals.qmd
+       - chapters/inst-01-big-iron.qmd
+       - chapters/inst-02-gradient-coils.qmd
+       - chapters/inst-03-rf-coils.qmd
+       - chapters/inst-04-safety.qmd
+    - part: chapters/part02-signals.qmd
       chapters:
-       - chapters/ch05-mr-signal-fundamentals.qmd
-       - chapters/ch06-macroscopic-model.qmd
-       - chapters/ch07-t1-relaxation.qmd
-       - chapters/ch08-t2-relaxation.qmd
-       - chapters/ch09-spin-echo.qmd
-       - chapters/ch10-inversion-recovery.qmd
-       - chapters/ch11-intermediate-summary.qmd
-    - part: chapters/part3-imageformation.qmd
+       - chapters/sig-01-mr-signal-fundamentals.qmd
+       - chapters/sig-02-macroscopic-model.qmd
+       - chapters/sig-03-t1-relaxation.qmd
+       - chapters/sig-04-t2-relaxation.qmd
+       - chapters/sig-05-spin-echo.qmd
+       - chapters/sig-06-inversion-recovery.qmd
+       - chapters/sig-07-intermediate-summary.qmd
+    - part: chapters/part03-imageformation.qmd
       chapters:
-       - chapters/ch12-image-formation-principles.qmd
-       - chapters/ch15-slice-selection.qmd
-       - chapters/ch17-imaging-within-slice.qmd
-       - chapters/ch14-fourier-series-kspace.qmd
-       - chapters/ch18-kspace-epi.qmd
-       - chapters/ch19-pulse-sequences.qmd
-       - chapters/ch20-image-quality.qmd
-       - chapters/ch21-image-data-formats.qmd
-    - part: chapters/part4-brain.qmd
+       - chapters/img-01-image-formation-principles.qmd
+       - chapters/img-02-slice-selection.qmd
+       - chapters/img-03-imaging-within-slice.qmd
+       - chapters/img-04-fourier-series-kspace.qmd
+       - chapters/img-05-kspace-epi.qmd
+       - chapters/img-06-pulse-sequences.qmd
+       - chapters/img-07-image-quality.qmd
+       - chapters/img-08-image-data-formats.qmd
+    - part: chapters/part04-brain.qmd
       chapters:
-       - chapters/ch22-brain-overview.qmd
-       - chapters/ch23-brain-package.qmd
-       - chapters/ch24-gross-anatomy.qmd
-       - chapters/ch26-neuronal-types-and-signaling.qmd
-       - chapters/ch28-gross-neurovascular.qmd
-       - chapters/ch29-fine-scale-neurovascular.qmd
-    - part: chapters/part5-functionalsignals.qmd
+       - chapters/brain-01-brain-overview.qmd
+       - chapters/brain-02-brain-package.qmd
+       - chapters/brain-03-gross-anatomy.qmd
+       - chapters/brain-04-neuronal-types-and-signaling.qmd
+       - chapters/brain-05-gross-neurovascular.qmd
+       - chapters/brain-06-fine-scale-neurovascular.qmd
+    - part: chapters/part05-functionalsignals.qmd
       chapters:
-       - chapters/ch31-walter-k.qmd
-       - chapters/ch32-blood-oxygenation-levels.qmd
-       - chapters/ch34-functional-mri-signal.qmd
-       - chapters/ch37-mathiesen-lauritzen.qmd
-       - chapters/ch38-electrophysiological-signal-definitions.qmd
-       - chapters/ch39-energy-consumption.qmd
-       - chapters/ch41-nvu-development.qmd
-    - part: chapters/part6-dataanalysis.qmd
+       - chapters/func-01-walter-k.qmd
+       - chapters/func-02-blood-oxygenation-levels.qmd
+       - chapters/func-03-functional-mri-signal.qmd
+       - chapters/func-04-mathiesen-lauritzen.qmd
+       - chapters/func-05-electrophysiological-signal-definitions.qmd
+       - chapters/func-06-energy-consumption.qmd
+       - chapters/func-07-nvu-development.qmd
+    - part: chapters/part06-dataanalysis.qmd
       chapters:
-       - chapters/ch35-preliminary-neurological-measurements.qmd
-       - chapters/ch42-general-linear-model.qmd
-       - chapters/ch44-signal-detection-theory.qmd
-       - chapters/ch46-discriminability-roc.qmd
-       - chapters/ch47-statistical-caution.qmd
-    - part: chapters/part7-vision.qmd
+       - chapters/data-01-preliminary-neurological-measurements.qmd
+       - chapters/data-02-general-linear-model.qmd
+       - chapters/data-03-signal-detection-theory.qmd
+       - chapters/data-04-discriminability-roc.qmd
+       - chapters/data-05-statistical-caution.qmd
+    - part: chapters/part07-vision.qmd
       chapters:
-       - chapters/ch49-introduction-to-vision.qmd
-       - chapters/ch50-history-of-vision-science.qmd
-       - chapters/ch51-discovery-of-multiple-maps.qmd
-       - chapters/ch52-organization-of-the-maps.qmd
-       - chapters/ch53-visual-specializations.qmd
-    - part: chapters/part8-diffusion.qmd
+       - chapters/vis-01-introduction-to-vision.qmd
+       - chapters/vis-02-history-of-vision-science.qmd
+       - chapters/vis-03-discovery-of-multiple-maps.qmd
+       - chapters/vis-04-organization-of-the-maps.qmd
+       - chapters/vis-05-visual-specializations.qmd
+    - part: chapters/part08-diffusion.qmd
       chapters:
-       - chapters/ch54-white-matter-biology.qmd
-       - chapters/ch55-principles-of-diffusion-imaging.qmd
-       - chapters/ch56-diffusion-imaging-of-the-brain.qmd
-       - chapters/ch57-models-of-voxel-level-diffusion.qmd
-       - chapters/ch58-voxel-level-reliability-measures.qmd
-       - chapters/ch59-tractography-combining-voxels-into-tracts.qmd
-       - chapters/ch60-tractography-analyzing-white-matter-tracts.qmd
-       - chapters/ch61-dki-dsi-wedeen-geometry.qmd
-    - part: chapters/part9-qmri.qmd
+       - chapters/dmri-01-white-matter-biology.qmd
+       - chapters/dmri-02-principles-of-diffusion-imaging.qmd
+       - chapters/dmri-03-diffusion-imaging-of-the-brain.qmd
+       - chapters/dmri-04-models-of-voxel-level-diffusion.qmd
+       - chapters/dmri-05-voxel-level-reliability-measures.qmd
+       - chapters/dmri-06-tractography-combining-voxels-into-tracts.qmd
+       - chapters/dmri-07-tractography-analyzing-white-matter-tracts.qmd
+       - chapters/dmri-08-dki-dsi-wedeen-geometry.qmd
+    - part: chapters/part09-qmri.qmd
       chapters:
-       - chapters/ch62-noddi-magnetization-transfer.qmd
-       - chapters/ch63-asl-qsm.qmd
-       - chapters/ch64-vaso-multiecho-mrf.qmd
-       - chapters/ch65-high-field-imaging.qmd
-       - chapters/ch66-mtv-gratio.qmd
+       - chapters/qmri-01-noddi-magnetization-transfer.qmd
+       - chapters/qmri-02-asl-qsm.qmd
+       - chapters/qmri-03-vaso-multiecho-mrf.qmd
+       - chapters/qmri-04-high-field-imaging.qmd
+       - chapters/qmri-05-mtv-gratio.qmd
     - part: chapters/part10-applications.qmd
       chapters:
-       - chapters/ch67-topology-spm-surface-visualization.qmd
-       - chapters/ch68-cortical-flattening-marching-cubes.qmd
-       - chapters/ch69-segmentation-visualization-extras.qmd
+       - chapters/app-01-topology-spm-surface-visualization.qmd
+       - chapters/app-02-cortical-flattening-marching-cubes.qmd
+       - chapters/app-03-segmentation-visualization-extras.qmd
     - part: "Resources"
       chapters:
        - chapters/resources/joseph-larmor.qmd

@@ -1,12 +1,12 @@
 ::: {.content-visible when-format="html"}
 
 <!-- No caption here. This include is wrapped in a Quarto figure div in
-     ch10-inversion-recovery.qmd, which supplies the caption so the figure
+     sig-06-inversion-recovery.qmd, which supplies the caption so the figure
      is numbered and cross-referenceable like every other figure in the
      book. Adding a <p class="caption"> back would double it up. -->
 
 <!-- This include loads no shared assets of its own. Its only consumer,
-     chapters/ch10-inversion-recovery.qmd, has already pulled them in by the
+     chapters/sig-06-inversion-recovery.qmd, has already pulled them in by the
      time it appears: figures.css, plotly-cartesian.min.js and qmrust_wasm.js
      from includes/fig-t1-equations.qmd, and data-t1map.js plus ir-shared.js
      from includes/fig-ir-mag-vs-signal.qmd. Order on the page is

@@ -16,7 +16,7 @@ This repository is a Quarto book project for *Human Neuroimaging with MRI: A Pri
 
 ## Repository layout
 
-- Source chapters live in `chapters/`.
+- Source chapters live in `chapters/`, named `<part>-<NN>-<topic>.qmd` (prefixes: `inst`, `sig`, `img`, `brain`, `func`, `data`, `vis`, `dmri`, `qmri`, `app`) with zero-padded part dividers `part01-*.qmd` through `part10-*.qmd`.
 - Chapter-specific resources live in `chapters/resources/`.
 - Image assets used by the book live in `chapters/images/`.
 - Shared styles live in `styles/`.

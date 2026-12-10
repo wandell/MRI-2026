@@ -7,7 +7,7 @@ description: Use this when creating, modifying, embedding, or debugging client-s
 
 ## Summary
 
-This book embeds dynamic scientific visualizations directly into chapters (e.g., `ch07-t1-relaxation.qmd`, `ch10-inversion-recovery.qmd`, and future vision/physics chapters). All interactive computation runs entirely in the reader's web browser without a server-side kernel, and pre-rendered animations play locally without external streaming dependencies.
+This book embeds dynamic scientific visualizations directly into chapters (e.g., `sig-03-t1-relaxation.qmd`, `sig-06-inversion-recovery.qmd`, and `vis-03-discovery-of-multiple-maps.qmd`). All interactive computation runs entirely in the reader's web browser without a server-side kernel, and pre-rendered animations play locally without external streaming dependencies.
 
 ## Guiding Principle: Standardize the *Wrapper*, Not the *Engine*
 
@@ -28,7 +28,7 @@ Because this is a static Quarto book with no shared backend, different chapters 
 | Pattern | Example / Origin | Best For | Runtime Dependencies | Interaction Model |
 |---|---|---|---|---|
 | **Observable JS (`{ojs}`) + Plot** | `ch07-fig-t1-recover.qmd` | Simple closed-form 1D equations | Built into Quarto | Reactive `viewof` sliders/inputs |
-| **Rust/Wasm (`qMRust`) + Plotly.js** | `ch10-inversion-recovery.qmd` (Mathieu Boudreau / qMRLab mOOC) | Heavy MRI physics/fitting solvers, standard 2D plots & slice heatmaps | `qmrust_wasm_bg.wasm` (~1.35 MB) + `plotly-cartesian.min.js` (~1.36 MB) | HTML form controls + precomputed LUTs |
+| **Rust/Wasm (`qMRust`) + Plotly.js** | `sig-06-inversion-recovery.qmd` (Mathieu Boudreau / qMRLab mOOC) | Heavy MRI physics/fitting solvers, standard 2D plots & slice heatmaps | `qmrust_wasm_bg.wasm` (~1.35 MB) + `plotly-cartesian.min.js` (~1.36 MB) | HTML form controls + precomputed LUTs |
 | **Vanilla JS + 2D Canvas / Raw WebGL** | `prf-explainer` (David Linhardt) | Custom animated narratives, direct-manipulation scenes, 3D cortical surfaces/meshes | Zero external JS libraries (pure browser 2D Canvas + WebGL) | Direct manipulation (drag, scroll, scrub) and/or stepped phases |
 | **Manim (Pre-rendered Video)** | 3Blue1Brown-style scripted animations (future) | Scripted geometric explanations (Bloch precession, $T_2$ dephasing, spin echoes, Fourier/$k$-space, slice selection) | None at runtime (compressed `.mp4`/`.webm` + static PNG poster) | Play, pause, scrub (non-interactive playback) |
 

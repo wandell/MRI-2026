@@ -8,7 +8,7 @@ changed.
 
 ## qMRLab mOOC — chapter 2, "T1 Mapping"
 
-- **Used in:** `chapters/ch10-inversion-recovery.qmd`
+- **Used in:** `chapters/sig-06-inversion-recovery.qmd`
 - **Author:** Mathieu Boudreau, NeuroPoly Lab, Polytechnique Montreal
 - **Source:** <https://qmrlab.org/mooc> · <https://github.com/qMRLab/mooc>
 - **Licence:** Creative Commons Attribution 4.0 International (CC BY 4.0),
@@ -128,7 +128,7 @@ $T_2$ doubled over the white matter they replace.
 
 ## prf-explainer — "How the Brain Maps the Visual Field"
 
-- **Used in:** `chapters/ch51-discovery-of-multiple-maps.qmd` via `chapters/includes/fig-prf-explainer.qmd`
+- **Used in:** `chapters/vis-03-discovery-of-multiple-maps.qmd` via `chapters/includes/fig-prf-explainer.qmd`
 - **Author:** David Linhardt, High Field MR Center, Medical University of Vienna
 - **Source:** <https://dlinhardt.github.io/prf-explainer/> · <https://github.com/dlinhardt/prf-explainer>
 - **Licences:** CC BY 4.0 (slides, text, figures, exported subject data); MIT (JavaScript and CSS code); Medical University of Vienna logos remain institutional trademarks.
