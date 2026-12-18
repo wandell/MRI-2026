@@ -59,5 +59,5 @@ Use the task-specific skills in `.github/skills/` when the request matches one o
 3. **Push:** Push the feature branch to origin: `git push -u origin <branch-name>`.
 4. **Open PR:** Create a pull request for review on GitHub using `gh pr create --web` (or `gh pr create --fill` and share the PR URL).
 5. **Review & CI:** Allow GitHub Actions (`ci.yml`) to render the book and verify internal links on the PR.
-6. **Merge:** Complete the merge on GitHub. Once merged, sync local `main`: `git checkout main && git pull origin main`.
+6. **Merge & Cleanup:** Complete the merge on GitHub. Once merged (or before starting a new task while still on a merged feature branch), run `utility/git_post_merge_cleanup.sh` to automatically switch to `main`, pull `origin/main`, and prune merged local branches.
 See `.github/skills/git-workflow/SKILL.md` for complete operating procedures.
