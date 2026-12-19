@@ -16,11 +16,9 @@ date: last-modified
 
 ![Schematic of the multi-room MRI system (Huettel et al., *Functional Magnetic Resonance Imaging*, 2e, Fig. 2.2).](images/ch01/system-rooms-diagram.png){#fig-ch01-system-rooms-diagram fig-alt="Diagram showing the scanner room, machine room, and console room with connections between components."}
 
-An MRI scanner is really a system, made up of many different sections. The hardware includes the main magnet, equipment for creating magnetic field gradients, radio frequency (RF) coils, power amplifiers, control electronics, and computers.
+An MRI scanner is a system made up of many different components. The system's hardware includes specialized equipment for MR - the main magnet, equipment for creating magnetic field gradients that vary over space and time, radio frequency (RF) coils that emit special signals. It also includes fundamental equipment such as power sources, control electronics, and computers. These many components must be coordinated, and the signals they generate must be both stable and any changes must be precisely synchronized. 
 
-All these different components must communicate with one another, and their signals must be both accurate and synchronized. When you purchase an MRI scanner, you are really purchasing a system that spans several groups of instruments in different rooms.
-
-Functional neuroimaging, one application of MRI, further requires systems that manage behavioral experiments. These systems are usually supplied by the research laboratory or specialized vendors. These present stimuli, record responses, and often monitor physiology such as respiration and heart rate. The timing of these systems must also be synchronized with the MR acquisition.
+Functional neuroimaging, one application of MRI, requires additional equipment to manage the human experiments. These systems are usually supplied by the research laboratory or in some case specialized vendors. These systems are used to present stimuli, record responses, and often monitor physiology such as respiration and heart rate. The timing of these systems must also be synchronized with the MR acquisition.
 
 Let's take a tour of the different parts of the system you would see at Stanford's Center for Cognitive and Neurobiological Imaging (CNI).
 
